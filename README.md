@@ -38,9 +38,9 @@ I turn messy data into answers people can act on, and I build the software aroun
 **Frontend:** React, Next.js, TypeScript, Tailwind CSS<br>
 **Every day:** C++ for algorithms, Git, GitHub Actions, Docker
 
-## A year of work, in 3D
+## My year on GitHub
 
-![3D contribution graph](profile-3d-contrib/profile-night-green.svg)
+![3D contribution graph](profile-3d-contrib/profile-night-rainbow.svg)
 
 ## Beyond code
 
